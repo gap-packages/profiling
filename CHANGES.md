@@ -1,7 +1,7 @@
 ## 2.6.3 (2026-07-29)
 
 * Remove unneeded dependancy on GAPDoc
-* Many changes to CI (does not effect usage)
+* Many changes to CI (does not affect usage)
 
 ## 2.6.2 (2025-06-21)
 
@@ -68,7 +68,7 @@
 
 * Further performance improvements
 * Fix memory leak which tended to cause crashes with very large profiles
-* Update how we find GMP (should not effect users)
+* Update how we find GMP (should not affect users)
 
 ## 2.0.0 (2018-03-29)
 

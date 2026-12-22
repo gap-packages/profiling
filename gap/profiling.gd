@@ -50,7 +50,7 @@ DeclareGlobalFunction( "MergeLineByLineProfiles" );
 #!   <P/>
 #!   The final (optional) argument is a record of options. Currently, the allowed
 #!   options are 'squash' (which is a boolean). If 'squash' is true then recursive
-#!   functions calls will be squashed, so the graph will not show recursive functions
+#!   function calls will be squashed, so the graph will not show recursive functions
 #!   calling themselves. The other allowed option is 'type', which can be "default"
 #!   (a standard flamegraph) or "reverse" (reverse the graph, showing the leaf functions
 #!   first)

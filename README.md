@@ -14,7 +14,7 @@ both provided by the GAP library), and outputs human-readable
 HTML files.
 
 There is also `OutputFlameGraph`, which outputs a graphical diagram
-showing which functions took the most time during exection.
+showing which functions took the most time during execution.
 
 ## Building
 

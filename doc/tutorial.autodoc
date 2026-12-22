@@ -43,7 +43,7 @@ At the very top is a link to a flame graph. These give a quick overview of which
 
 From this graph we can see that <C>f</C> called <Ref Func="Intersection" BookName="ref"/>, which called the function <C>Intersection2 perm groups</C> near line 2950 in <F>stbcbckt.gi</F>. This function spent most of its time in <C>PartitionBacktrack</C>, and a little time in <C>Stabilizer</C>.
 
-Whenever you generate a profile which contains timing information, a flame graph link will be show on the first page of your generated profile!
+Whenever you generate a profile which contains timing information, a flame graph link will be shown on the first page of your generated profile!
 
 
 @Section FAQ / Problems
